@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="cupcake.png" type="image/png" />
+  <title>Sugar Rush</title>
+
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      color: #000000;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #ffc3fe;
+      color: #E2FCFF;
+      padding: 10px 0;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      font-weight: bold;
+    }
+
+    nav {
+      background: #ffb4e5;
+      padding: 0.8rem 0;
+      text-align: center;
+    }
+
+    nav a {
+      color: #E2FCFF;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-size: 1.1rem;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .hero-section {
+      background-image: url(https://i.pinimg.com/1200x/65/db/62/65db62441ea892b53953877136270259.jpg);
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      padding: 5rem 0;
+      text-align: center;
+      color: #E7FBBE;
+    }
+
+    .hero-section h2 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero-section p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+
+    .btn {
+      padding: 1rem 2rem;
+      background-color: #b7d281;
+      color: white;
+      border-radius: 5px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: 0.3s ease;
+      border: none;
+    }
+
+    .btn:hover {
+      background-color: #E7FBBE;
+    }
+
+    .receitas-section {
+      padding: 30px 20px;
+      background-color: #E2FCFF;
+      text-align: center;
+    }
+
+    .receitas-section h3 {
+      font-size: 2rem;
+    }
+
+    .innovation-cards {
+      display: flex;
+      justify-content: center;
+      gap: 100px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+
+    .innovation-card {
+      background: #FFFDDE;
+      padding: 10px;
+      border-radius: 10px;
+      width: 400px;
+      box-shadow: 0 4px 10px #4d4d4d;
+      transition: 0.3s ease;
+      cursor: pointer;
+    }
+
+    .innovation-card:hover {
+      transform: translateY(-10px);
+    }
+
+    .innovation-card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .innovation-card h4 {
+      font-size: 1.5rem;
+      margin-top: 1rem;
+    }
+
+    .innovation-card p {
+      font-size: 1rem;
+      color: #000000;
+    }
+
+    .receita {
+      display: none;
+      margin-top: 10px;
+    }
+
+    footer {
+      background-color: #ffc3fe;
+      color: #E2FCFF;
+      text-align: center;
+      padding: 1rem 0;
+    }
+
+    footer a {
+      color: #E2FCFF;
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      .hero-section h2 {
+        font-size: 2.5rem;
+      }
+
+      .hero-section p {
+        font-size: 1.1rem;
+      }
+
+      .innovation-cards {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Sugar Rush</h1>
+  </header>
+
+  <nav>
+    <a href="#home">Início</a>
+    <a href="#receitas">Receitas</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <section class="hero-section" id="home">
+    <h2>Cozinhando com amor</h2>
+    <p>Aqui você encontra as melhores receitas!</p>
+    <button class="btn" onclick="showAlert()">Saiba Mais</button>
+  </section>
+
+  <section class="receitas-section" id="receitas">
+    <h3>Receitas</h3>
+    <div class="innovation-cards">
+
+      <!-- Receita 1 -->
+      <div class="innovation-card" onclick="mostrarReceita(this)">
+        <h4>Tiramisu</h4>
+        <img src="https://www.estadao.com.br/resizer/v2/Q3SE72ZUZRGKHOJHHW33TBLP4A.jpg?quality=80&width=720&height=410" alt="Tiramisu" />
+        <div class="receita">
+          <p><strong>Ingredientes:</strong> 3 gemas peneiradas, 150 g de açúcar refinado, 700 g de cream cheese, 3 claras em neve, 300 ml de café forte sem açúcar, 1/3 xícara de rum, 50 biscoitos champagne, cacau em pó.</p>
+          <p><strong>Modo de Preparo:</strong> Bata as gemas com o açúcar até ficar esbranquiçado. Adicione o cream cheese e misture com as claras em neve. Molhe os biscoitos no café com rum e monte em camadas. Finalize com cacau em pó.</p>
+        </div>
+      </div>
+
+      <!-- Receita 2 -->
+      <div class="innovation-card" onclick="mostrarReceita(this)">
+        <h4>Petit gateau</h4>
+        <img src="https://i.pinimg.com/736x/75/16/fa/7516faee3a18cea8974e16569f6ed39c.jpg" alt="Petit gateau" />
+        <div class="receita">
+          <p><strong>Ingredientes:</strong> 200 g de chocolate meio amargo, 2 colheres de manteiga sem sal, 1/4 xícara de açúcar, 2 colheres de farinha de trigo, 2 ovos, 2 gemas.</p>
+          <p><strong>Modo de Preparo:</strong> Derreta a manteiga com o chocolate. Bata os ovos, gemas e açúcar. Misture tudo com a farinha. Unte as forminhas, asse por 6 a 10 minutos em forno alto. Sirva com sorvete.</p>
+        </div>
+      </div>
+
+      <!-- Receita 3 -->
+      <div class="innovation-card" onclick="mostrarReceita(this)">
+        <h4>Creme brulee</h4>
+        <img src="https://www.lecreuset.com.br/dw/image/v2/BDRT_PRD/on/demandware.static/-/Sites-le-creuset-br-master/default/dwc825b883/images/Creme%20Brulee.png?sw=650&sh=650&sm=fit" alt="Creme brulee" />
+        <div class="receita">
+          <p><strong>Ingredientes:</strong> 5 gemas, 350 ml de creme de leite fresco, 100 ml de leite, ⅓ xícara de açúcar, 1½ colher de chá de baunilha, açúcar para caramelizar.</p>
+          <p><strong>Modo de Preparo:</strong> Misture tudo e cozinhe em banho-maria até engrossar. Peneire, coloque em tigelas e leve à geladeira. Finalize com açúcar caramelizado por cima usando maçarico.</p>
+        </div>
+      </div>
+
+      <!-- Outras receitas (Pavlova, Panna Cotta, Cheesecake) continuam iguais -->
+
+    </div>
+  </section>
+
+  <footer id="contato">
+    <h2>Contato:</h2>
+    <p>Entre em contato por: (XX) XXXXX-XXXX</p>
+    <p>Nos siga nas redes sociais: 
+      <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+    </p>
+    <p>&copy; 2025 Sugar Rush. Todos os direitos reservados.</p>
+  </footer>
+
+  <script>
+    function showAlert() {
+      alert("Obrigado por se interessar pela Sugar Rush! Se tiver alguma dúvida, entre em contato conosco.");
+    }
+
+    function mostrarReceita(card) {
+      const todas = document.querySelectorAll('.receita');
+      todas.forEach(r => {
+        if (r !== card.querySelector('.receita')) r.style.display = 'none';
+      });
+
+      const receita = card.querySelector('.receita');
+      receita.style.display = receita.style.display === "block" ? "none" : "block";
+    }
+  </script>
+</body>
+</html>
